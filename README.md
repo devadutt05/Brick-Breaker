@@ -2,7 +2,7 @@
 
 A minimal Brick Breaker game that runs in the browser. Built with plain HTML, CSS and JavaScript (Canvas), with no libraries or build step.
 
-**Play it:** https://YOUR-USERNAME.github.io/brick-breaker/
+**Play it:** https://devadutt.github.io/Brick-Breaker/
 
 <!-- Drag your gameplay recording into this README while editing it on GitHub, and it will appear here. -->
 
