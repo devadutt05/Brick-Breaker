@@ -40,4 +40,4 @@ A minimal Brick Breaker game that runs in the browser. Built with plain HTML, CS
 
 ## About
 
-Made by YOUR NAME. Feedback is welcome.
+Made by DEV DUTT BHARDWAJ. Feedback is welcome.
